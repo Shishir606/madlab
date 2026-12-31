@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Project1"
+rootProject.name = "VisitingCard"
 include(":app")
  
